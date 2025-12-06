@@ -1,1 +1,7 @@
-# global.json
+{
+  "sdk": {
+    "version": "10.0.100",
+    "rollForward": "latestMajor",
+    "allowPrerelease": false
+  }
+}
